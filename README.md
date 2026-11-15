@@ -1,4 +1,4 @@
-# Prodaja knjiga
+# Prodaja knjiga(W.I.P.)
 
 Školski React projekat: mala knjižara sa pretragom, filtriranjem, poručivanjem i istorijom porudžbina.
 
