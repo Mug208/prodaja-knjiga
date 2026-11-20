@@ -4,7 +4,7 @@ import KoriceKnjige from './KoriceKnjige';
 import { cenaDostave, besplatnaDostavaOd, stopaPopusta } from '../podaci/knjige';
 import { formatirajCenu } from '../alatke/format';
 
-// Provera popunjenosti forme, vraća objekat sa porukama o greškama
+
 function proveriFormu(podaciForme) {
 
     const greske = {};
@@ -48,12 +48,12 @@ function FormaNarudzbine({ knjiga, priSlanju, priOtkazivanju }) {
     const [prijavaNaNovosti, setPrijavaNaNovosti] = useState(false);
     const [greske, setGreske] = useState({});
 
-    // Brisanje poruke o grešci kad korisnik počne da ispravlja polje
+    
     function obrisiGresku(nazivPolja) {
         setGreske({ ...greske, [nazivPolja]: undefined });
     }
 
-    // Povećanje i smanjenje količine, ograničeno zalihom knjige
+    
     function promeniKolicinu(izmena) {
         const novaKolicina = Math.min(
             knjiga.zaliha,
@@ -62,7 +62,7 @@ function FormaNarudzbine({ knjiga, priSlanju, priOtkazivanju }) {
         setKolicina(novaKolicina);
     }
 
-    // Slanje forme, greške se prikazuju ispod polja
+    
     function obradiSlanje(dogadjaj) {
 
         dogadjaj.preventDefault();
@@ -88,7 +88,7 @@ function FormaNarudzbine({ knjiga, priSlanju, priOtkazivanju }) {
         priSlanju(podaciForme);
     }
 
-    // Obračun cene koji se odmah ažurira sa promenom forme
+    
     const medjuzbir = knjiga.cena * kolicina;
     const popust = prijavaNaNovosti
         ? Math.round(medjuzbir * stopaPopusta)
@@ -156,7 +156,7 @@ function FormaNarudzbine({ knjiga, priSlanju, priOtkazivanju }) {
                             id="forma-ime"
                             type="text"
                             autoComplete="name"
-                            placeholder="Na primer: Milica Petrović"
+                            placeholder="Na primer: Senf Muehović"
                             value={ime}
                             onChange={(dogadjaj) => {
                                 setIme(dogadjaj.target.value);
@@ -178,7 +178,7 @@ function FormaNarudzbine({ knjiga, priSlanju, priOtkazivanju }) {
                             id="forma-email"
                             type="email"
                             autoComplete="email"
-                            placeholder="milica@primer.com"
+                            placeholder="senf@primer.com"
                             value={email}
                             onChange={(dogadjaj) => {
                                 setEmail(dogadjaj.target.value);

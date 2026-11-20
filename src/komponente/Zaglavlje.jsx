@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Leaf, ShoppingBag } from 'lucide-react';
 
-// Veze u glavnoj navigaciji
+
 const veze = [
     { identifikator: 'pocetna', naziv: 'Početna', adresa: '#pocetna' },
     { identifikator: 'knjige', naziv: 'Knjige', adresa: '#knjige' },

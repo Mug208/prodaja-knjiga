@@ -1,6 +1,6 @@
 import { Leaf } from 'lucide-react';
 
-// Godina za prikaz u podnožju
+
 const tekucaGodina = new Date().getFullYear();
 
 function Podnozje() {

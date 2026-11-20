@@ -24,11 +24,11 @@ function App() {
     const [kategorija, setKategorija] = useState("Sve");
     const [sortiranje, setSortiranje] = useState("preporuceno");
 
-    // Knjiga koja je trenutno izabrana za poručivanje
+    
     const izabranaKnjiga =
         knjige.find((knjiga) => knjiga.id === izabranaKnjigaId) || null;
 
-    // Filtriranje i sortiranje knjiga na osnovu pretrage i kategorije
+    
     const prikazaneKnjige = knjige
         .filter((knjiga) => {
 
@@ -61,19 +61,19 @@ function App() {
             return 0;
         });
 
-    // Otvaranje forme za poručivanje izabrane knjige
+    
     function otvoriFormuPorudzbine(idKnjige) {
         setZavrsenaPorudzbina(null);
         setIzabranaKnjigaId(idKnjige);
     }
 
-    // Zatvaranje prozora za poručivanje
+    
     function zatvoriModalPorudzbine() {
         setIzabranaKnjigaId(null);
         setZavrsenaPorudzbina(null);
     }
 
-    // Prihvat porudžbine posle popunjene forme
+    
     function obradiSlanjePorudzbine(podaciForme) {
 
         const knjiga = knjige.find((stavka) => stavka.id === izabranaKnjigaId);
@@ -116,7 +116,7 @@ function App() {
             status: "Primljeno"
         };
 
-        // Smanjenje zalihe i povećanje broja prodatih primeraka
+        
         const azuriraneKnjige = knjige.map((stavka) => {
 
             if (stavka.id === knjiga.id) {
@@ -132,20 +132,20 @@ function App() {
 
         setKnjige(azuriraneKnjige);
 
-        // Nova porudžbina se dodaje na početak liste
+        
         setPorudzbine([porudzbina, ...porudzbine]);
 
         setIzabranaKnjigaId(null);
         setZavrsenaPorudzbina(porudzbina);
     }
 
-    // Otvaranje istorije porudžbina
+    
     function otvoriIstoriju() {
         zatvoriModalPorudzbine();
         setIstorijaOtvorena(true);
     }
 
-    // Povratak na sve knjige bez filtera
+    
     function resetujFiltere() {
         setPretraga("");
         setKategorija("Sve");

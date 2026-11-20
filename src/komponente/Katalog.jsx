@@ -28,7 +28,7 @@ function Katalog({
                     </p>
                 </div>
 
-                {/* Polje za pretragu i izbor sortiranja */}
+                {}
                 <div className="catalog-toolbar">
                     <div className="search-field">
                         <Search size={18} aria-hidden="true" />
@@ -72,7 +72,7 @@ function Katalog({
                     </div>
                 </div>
 
-                {/* Dugmad za izbor kategorije */}
+                {}
                 <div className="category-pills" role="group" aria-label="Kategorije knjiga">
                     {kategorije.map((stavka) => (
                         <button

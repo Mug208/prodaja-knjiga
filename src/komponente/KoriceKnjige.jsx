@@ -1,4 +1,4 @@
-// Boje i tekstovi koriča za svaku knjigu
+
 const stiloviKorica = {
     'mali-princ': {
         pozadina: '#f4d35e',
@@ -50,7 +50,7 @@ const stiloviKorica = {
     },
 };
 
-// Crtež na koricama za svaku knjigu
+
 function IlustracijaKorica({ korice, naglasak, mastilo }) {
 
     switch (korice) {
@@ -60,7 +60,7 @@ function IlustracijaKorica({ korice, naglasak, mastilo }) {
                     <circle cx="120" cy="205" r="46" fill={naglasak} />
                     <circle cx="104" cy="192" r="7" fill={mastilo} opacity="0.25" />
                     <circle cx="135" cy="218" r="10" fill={mastilo} opacity="0.2" />
-                    <path d="M120 148l4 10 11 1-8 7 2 11-9-6-9 6 2-11-8-7 11-1z" fill={mastilo} />
+                    <path d="M120 230l4 10 11 1-8 7 2 11-9-6-9 6 2-11-8-7 11-1z" fill={mastilo} />
                     <path d="M70 160l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z" fill={mastilo} opacity="0.7" />
                     <path d="M172 172l2 5 6 1-4 4 1 6-5-3-5 3 1-6-4-4 6-1z" fill={mastilo} opacity="0.7" />
                 </g>

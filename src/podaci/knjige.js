@@ -1,4 +1,4 @@
-// Osnovni podaci o knjigama, kategorijama i pravilima dostave.
+
 
 const knjige = [
     {
@@ -69,10 +69,10 @@ const knjige = [
     }
 ];
 
-// Kategorije za filtriranje knjiga
+
 const kategorije = ["Sve", "Klasici", "Poezija", "Savremeno"];
 
-// Pravila dostave i popusta
+
 const cenaDostave = 300;
 const besplatnaDostavaOd = 3000;
 const stopaPopusta = 0.1;

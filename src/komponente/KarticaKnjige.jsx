@@ -2,7 +2,7 @@ import { ArrowRight, BookOpen, Check, PackageX } from 'lucide-react';
 import KoriceKnjige from './KoriceKnjige';
 import { formatirajCenu } from '../alatke/format';
 
-// Određuje oznaku i ikonicu na osnovu broja knjiga na stanju
+
 function dohvatiPodatkeOZalihi(zaliha) {
 
     if (zaliha === 0) {

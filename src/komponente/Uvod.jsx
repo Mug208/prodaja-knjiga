@@ -42,7 +42,7 @@ function Uvod() {
                     </ul>
                 </div>
 
-                {/* Ukrasna ilustracija sa knjigama, čitači ekrana je preskaču */}
+                {}
                 <div className="hero-art" aria-hidden="true">
                     <div className="hero-sun" />
                     <div className="hero-leaf hero-leaf-one">

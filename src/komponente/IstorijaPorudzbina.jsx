@@ -5,7 +5,7 @@ import { formatirajDatum, formatirajCenu } from '../alatke/format';
 
 function IstorijaPorudzbina({ otvoreno, porudzbine, priZatvaranju }) {
 
-    // Istorija se ne prikazuje dok je prozor zatvoren
+    
     if (!otvoreno) {
         return null;
     }

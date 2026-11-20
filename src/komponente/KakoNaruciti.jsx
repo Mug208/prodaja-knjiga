@@ -1,6 +1,6 @@
 import { ArrowRight, ClipboardList, Leaf, PackageCheck, Search } from 'lucide-react';
 
-// Koraci za naručivanje knjige
+
 const koraci = [
     {
         broj: '01',

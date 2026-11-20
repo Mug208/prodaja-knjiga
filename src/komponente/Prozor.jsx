@@ -12,11 +12,11 @@ function Prozor({
     const refPanela = useRef(null);
 
     useEffect(() => {
-        // Zabrani skrolovanje stranice dok je prozor otvoren
+        
         const prethodnoPrelivanje = document.body.style.overflow;
         document.body.style.overflow = 'hidden';
 
-        // Zatvori prozor tasterom Escape
+        
         function obradiPritisakTastera(dogadjaj) {
             if (dogadjaj.key === 'Escape') {
                 priZatvaranju();
@@ -25,7 +25,7 @@ function Prozor({
 
         document.addEventListener('keydown', obradiPritisakTastera);
 
-        // Postavi fokus na prvo polje forme prilikom otvaranja
+        
         const prvoPolje = refPanela.current?.querySelector('input, select, textarea');
         prvoPolje?.focus({ preventScroll: true });
 
@@ -35,7 +35,7 @@ function Prozor({
         };
     }, [priZatvaranju]);
 
-    // Klik na tamnu pozadinu takođe zatvara prozor
+    
     function klikNaPozadinu(dogadjaj) {
         if (dogadjaj.target === dogadjaj.currentTarget) {
             priZatvaranju();

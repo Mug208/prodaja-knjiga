@@ -5,7 +5,7 @@ function SpisakKnjiga({ knjige, priPorucivanju }) {
     return (
         <div className="book-grid">
 
-            {/* Svaka knjiga ima svoj jedinstveni key */}
+            {}
             {knjige.map((knjiga) => (
                 <KarticaKnjige
                     key={knjiga.id}

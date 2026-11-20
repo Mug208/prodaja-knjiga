@@ -10,7 +10,7 @@ function ModalPorudzbine({
     priOtvaranjuIstorije,
 }) {
 
-    // Prikaz potvrde kad je porudžbina uspešno poslata
+    
     if (zavrsenaPorudzbina) {
         return (
             <Prozor
@@ -28,7 +28,7 @@ function ModalPorudzbine({
         );
     }
 
-    // Bez izabrane knjige prozor se ne prikazuje
+    
     if (!knjiga) {
         return null;
     }
